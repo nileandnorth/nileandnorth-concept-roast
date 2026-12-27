@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slowlight — Coffee Roasters</title>
+<meta name="description" content="Slowlight is a fictional specialty coffee roastery, built as a design study: one long page, warm daylight, printed-spread proportions.">
+<meta name="theme-color" content="#F2ECDF">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/instrument-serif-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-959.webp" imagesrcset="img/hero-480.webp 480w, img/hero-720.webp 720w, img/hero-959.webp 959w" imagesizes="(min-width: 900px) 40vw, 92vw">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2ECDF'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%236B1C22'/%3E%3C/svg%3E">
+<meta property="og:title" content="Slowlight — Coffee Roasters">
+<meta property="og:description" content="A fictional specialty coffee roastery, made as a design study.">
+<meta property="og:type" content="website">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="masthead__in">
+    <a class="mark" href="#top">Slowlight</a>
+    <p class="masthead__mid">Coffee Roasters <span aria-hidden="true">·</span> Issue 01</p>
+    <p class="masthead__end">A concept</p>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+</header>
+
+<main id="main">
+
+  <!-- Cover -->
+  <section class="cover wrap" id="top" aria-labelledby="cover-title">
+    <div class="cover__type">
+      <div class="cover__head reveal" style="--d:60ms">
+        <p class="label">Issue 01 <span class="dot" aria-hidden="true"></span> First light</p>
+        <p class="cover__no">No. 01</p>
+      </div>
+      <h1 class="display" id="cover-title" data-split>The long morning</h1>
+      <p class="deck reveal" style="--d:520ms">Coffee roasted for the hours when nothing is urgent. Small batches, one roaster, no shortcuts.</p>
+      <ul class="cover__meta reveal" style="--d:640ms">
+        <li>Roasted weekly</li>
+        <li>Twelve origins</li>
+        <li>Est. 2019</li>
+      </ul>
+    </div>
+
+    <figure class="cover__fig fig fig--wipe reveal" style="--d:260ms">
+      <div class="fig__frame">
+        <img src="img/hero-720.webp"
+             srcset="img/hero-480.webp 480w, img/hero-720.webp 720w, img/hero-959.webp 959w"
+             sizes="(min-width: 900px) 40vw, 92vw"
+             width="959" height="1198" fetchpriority="high" decoding="async"
+             alt="A cup of black filter coffee on cream linen, beside a folded oxblood napkin and a brass spoon, in low morning light.">
+      </div>
+      <figcaption>
+        <span class="cap">Morning service, first cup. Photographed at 07:40.</span>
+        <span class="folio">01</span>
+      </figcaption>
+    </figure>
+
+    <p class="cue" aria-hidden="true"><span>Scroll</span><span class="cue__line"></span></p>
+  </section>
+
+  <!-- 01 Origin -->
+  <section class="chapter wrap" id="origin" aria-labelledby="h-origin">
+    <div class="rail" aria-hidden="true">
+      <span class="rail__num">01</span>
+      <span class="rail__label">Origin</span>
+    </div>
+    <div class="chapter__body">
+      <h2 class="h2" id="h-origin" data-split>High ground, thin air.</h2>
+
+      <div class="prose prose--2 prose--cap">
+        <p class="reveal">Coffee is grown on hillsides too steep to farm any other way. Above two thousand metres the air thins, the fruit ripens slowly, and the sugars concentrate. That is the first half of the work, and it happens long before we touch anything.</p>
+        <p class="reveal" style="--d:120ms">We buy from twelve farms, most of them small enough to know by name. We pay for the pick, not the story. Then we wait for the harvest to dry, which is the longest and least glamorous part of good coffee.</p>
+      </div>
+
+      <figure class="fig fig--wipe fig--wide reveal">
+        <div class="fig__frame">
+          <img src="img/origin-1100.webp"
+               srcset="img/origin-480.webp 480w, img/origin-800.webp 800w, img/origin-1100.webp 1100w, img/origin-1313.webp 1313w"
+               sizes="(min-width: 900px) 68vw, 96vw"
+               width="1313" height="875" loading="lazy" decoding="async"
+               alt="Two weathered hands holding ripe red coffee cherries above unbleached paper on a wooden table.">
+        </div>
+        <figcaption>
+          <span class="cap">Hand-picked cherries, sorted the same afternoon.</span>
+          <span class="folio">04</span>
+        </figcaption>
+      </figure>
+
+      <dl class="stats reveal">
+        <div><dt>Altitude</dt><dd>2,100<span>m</span></dd></div>
+        <div><dt>Farms</dt><dd>12</dd></div>
+        <div><dt>Drying</dt><dd>21<span>days</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Pull quote band -->
+  <section class="quote" aria-label="House statement">
+    <blockquote class="quote__text" data-split-words>
+      Altitude does the first half of the work. We do the rest, slowly.
+    </blockquote>
+    <p class="quote__attr">Roaster's note, kept above the mill</p>
+    <span class="quote__folio" aria-hidden="true">06</span>
+  </section>
+
+  <!-- 02 Roast -->
+  <section class="roast" id="roast" aria-labelledby="h-roast">
+    <div class="roast__stage">
+      <div class="roast__media" data-parallax="0.18">
+        <img src="img/roast-1100.webp"
+             srcset="img/roast-480.webp 480w, img/roast-800.webp 800w, img/roast-1100.webp 1100w, img/roast-1313.webp 1313w"
+             sizes="100vw"
+             width="1313" height="875" loading="lazy" decoding="async"
+             alt="Freshly roasted coffee beans spilling from a linen sack onto a pale stone slab.">
+      </div>
+      <p class="roast__cap">Second crack, eleven minutes in</p>
+    </div>
+
+    <div class="roast__panel">
+      <div class="roast__panelIn wrap">
+        <div class="rail" aria-hidden="true">
+          <span class="rail__num">02</span>
+          <span class="rail__label">Roast</span>
+        </div>
+        <div class="chapter__body">
+          <h2 class="h2" id="h-roast" data-split>Twelve minutes decide everything.</h2>
+          <p class="prose reveal">A roast is a series of small decisions made quickly. We keep them few: one profile per origin, adjusted by the season, tasted every morning before anything leaves the building.</p>
+
+          <ol class="profiles">
+            <li class="profile reveal">
+              <span class="profile__num">01</span>
+              <h3 class="profile__name">Light</h3>
+              <p class="profile__copy">Fruit forward, tea-clean. Best before ten.</p>
+            </li>
+            <li class="profile reveal" style="--d:110ms">
+              <span class="profile__num">02</span>
+              <h3 class="profile__name">House</h3>
+              <p class="profile__copy">Balanced and forgiving. Brewed all day.</p>
+            </li>
+            <li class="profile reveal" style="--d:220ms">
+              <span class="profile__num">03</span>
+              <h3 class="profile__name">Dark</h3>
+              <p class="profile__copy">For milk, and for mornings that need it.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Pour -->
+  <section class="chapter chapter--pour wrap" id="pour" aria-labelledby="h-pour">
+    <div class="rail" aria-hidden="true">
+      <span class="rail__num">03</span>
+      <span class="rail__label">Pour</span>
+    </div>
+    <div class="chapter__body pour">
+      <div class="pour__col">
+        <h2 class="h2" id="h-pour" data-split>Ninety grams. Ninety seconds.</h2>
+        <ol class="steps">
+          <li class="step" data-step>
+            <span class="step__num">01</span>
+            <div><h3 class="step__name">Rinse</h3><p class="step__copy">Wet the paper, warm the cup. There is nothing worse than a cold cup.</p></div>
+          </li>
+          <li class="step" data-step>
+            <span class="step__num">02</span>
+            <div><h3 class="step__name">Bloom</h3><p class="step__copy">Ninety grams of water, thirty seconds. Let the coffee breathe.</p></div>
+          </li>
+          <li class="step" data-step>
+            <span class="step__num">03</span>
+            <div><h3 class="step__name">Pour</h3><p class="step__copy">Slow circles, centre out. Keep the bed flat and the water moving.</p></div>
+          </li>
+          <li class="step" data-step>
+            <span class="step__num">04</span>
+            <div><h3 class="step__name">Wait</h3><p class="step__copy">It finishes on its own. Give it the last minute.</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <figure class="fig fig--wipe pour__fig reveal">
+        <div class="fig__frame">
+          <img src="img/pour-720.webp"
+               srcset="img/pour-480.webp 480w, img/pour-720.webp 720w, img/pour-959.webp 959w"
+               sizes="(min-width: 900px) 34vw, 92vw"
+               width="959" height="1198" loading="lazy" decoding="async"
+               alt="A gooseneck kettle pouring water into a white ceramic dripper on a glass carafe, steam backlit by a window.">
+        </div>
+        <figcaption>
+          <span class="cap">The 07:00 pour, second batch.</span>
+          <span class="folio">09</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 04 Table -->
+  <section class="table" id="table" aria-labelledby="h-table">
+    <div class="table__media" data-parallax="0.14">
+      <img src="img/bar-1100.webp"
+           srcset="img/bar-480.webp 480w, img/bar-800.webp 800w, img/bar-1100.webp 1100w, img/bar-1313.webp 1313w"
+           sizes="100vw"
+           width="1313" height="875" loading="lazy" decoding="async"
+           alt="A light-filled coffee bar with cream plaster walls, a pale oak counter, an oxblood tiled splashback and rows of ceramic cups.">
+    </div>
+    <div class="table__over">
+      <p class="label">04 <span class="dot" aria-hidden="true"></span> Table</p>
+      <h2 class="h2 h2--light" id="h-table" data-split>Where it ends up.</h2>
+      <p class="table__copy">A roastery is only as good as the rooms it supplies. We roast on Thursday, rest over the weekend, and ship on Monday, so the coffee lands midweek with the gas still in it.</p>
+    </div>
+    <p class="table__folio">12</p>
+  </section>
+
+  <section class="close wrap" aria-label="Colophon">
+    <div class="close__grid">
+      <p class="close__line reveal">Twelve origins. One roaster. Every Thursday.</p>
+      <div class="close__small reveal" style="--d:140ms">
+        <p>Slowlight is an invented roastery. No real company, product, price or claim appears on this page.</p>
+        <p>Set in Instrument Serif, Source Serif and Archivo. Photography made for this study. No third-party requests.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="foot__mark">Slowlight</span>
+    <p class="foot__note">Concept demo by Nile &amp; North — fictional brand</p>
+    <a class="foot__top" href="#top">Top <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+.deploy_key*
+node_modules/
+shots/
+check.mjs
+package.json
+package-lock.json
+*.png
+.git/
