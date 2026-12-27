@@ -240,9 +240,11 @@ figcaption{
   font-family:var(--sans);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2);
   margin-bottom:.5rem;
 }
+.stats div{min-width:0}
 .stats dd{
-  font-family:var(--serif);font-size:clamp(1.7rem,4vw,2.6rem);line-height:1;color:var(--ink);
-  display:flex;align-items:baseline;gap:.25em;
+  font-family:var(--serif);font-size:clamp(1.35rem,3.9vw,2.6rem);line-height:1;color:var(--ink);
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:.1em .25em;
+  overflow-wrap:anywhere;
 }
 .stats dd span{
   font-family:var(--sans);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sienna);
