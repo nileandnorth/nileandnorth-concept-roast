@@ -1,0 +1,97 @@
+Review this concept demo page as a senior editorial designer and a copy chief. Be harsh. No praise padding, no restating what it is.
+
+Live page: https://nileandnorth.github.io/nileandnorth-concept-roast/   (open it if you can. If you cannot open it, say so in line one, then critique from the material given)
+
+What it is: a portfolio concept demo for an invented specialty coffee roastery called Slowlight. One long single page, English only, five sections: cover, 01 Origin, 02 Roast, 03 Pour, 04 Table. Made with zero budget for a small studio's portfolio.
+
+Art direction it must hit: warm and light. Cream and bone paper, deep oxblood accent, natural daylight photography, magazine-editorial feel with real typographic hierarchy, generous margins, captions and folios like a printed spread. Motion should feel like turning pages: sticky chapters, image wipes, type that sets itself as you scroll. Mobile-first, fast, no third-party requests, self-hosted fonts and webp images.
+
+Copy on the page, verbatim:
+---
+Slowlight — Coffee Roasters
+Slowlight
+Coffee Roasters
+·
+Issue 01
+A concept
+Issue 01
+First light
+No. 01
+The long morning
+Coffee roasted for the hours when nothing is urgent. Small batches, one roaster, no shortcuts.
+Roasted weekly
+Twelve origins
+Est. 2019
+Morning service, first cup. Photographed at 07:40.
+01
+Scroll
+01
+Origin
+High ground, thin air.
+Coffee is grown on hillsides too steep to farm any other way. Above two thousand metres the air thins, the fruit ripens slowly, and the sugars concentrate. That is the first half of the work, and it happens long before we touch anything.
+We buy from twelve farms, most of them small enough to know by name. We pay for the pick, not the story. Then we wait for the harvest to dry, which is the longest and least glamorous part of good coffee.
+Hand-picked cherries, sorted the same afternoon.
+04
+Altitude
+2,100
+m
+Farms
+12
+Drying
+21
+days
+Altitude does the first half of the work. We do the rest, slowly.
+Roaster's note, kept above the mill
+06
+Second crack, eleven minutes in
+02
+Roast
+Twelve minutes decide everything.
+A roast is a series of small decisions made quickly. We keep them few: one profile per origin, adjusted by the season, tasted every morning before anything leaves the building.
+01
+Light
+Fruit forward, tea-clean. Best before ten.
+02
+House
+Balanced and forgiving. Brewed all day.
+03
+Dark
+For milk, and for mornings that need it.
+03
+Pour
+Ninety grams. Ninety seconds.
+01
+Rinse
+Wet the paper, warm the cup. There is nothing worse than a cold cup.
+02
+Bloom
+Ninety grams of water, thirty seconds. Let the coffee breathe.
+03
+Pour
+Slow circles, centre out. Keep the bed flat and the water moving.
+04
+Wait
+It finishes on its own. Give it the last minute.
+The 07:00 pour, second batch.
+09
+04
+Table
+Where it ends up.
+A roastery is only as good as the rooms it supplies. We roast on Thursday, rest over the weekend, and ship on Monday, so the coffee lands midweek with the gas still in it.
+12
+Twelve origins. One roaster. Every Thursday.
+Slowlight is an invented roastery. No real company, product, price or claim appears on this page.
+Set in Instrument Serif, Source Serif and Archivo. Photography made for this study. No third-party requests.
+Slowlight
+Concept demo by Nile &amp; North — fictional brand
+Top
+↑
+---
+
+Answer four things:
+1. Design: where it reads as generic, template-like or amateur, and the specific fix for each.
+2. Copy: where it is vague, cliche or off-register for a global brand campaign. Give your replacement wording for the three weakest lines.
+3. What to cut, and what is missing.
+4. The single highest-impact change, in one sentence.
+
+Max 400 words.
