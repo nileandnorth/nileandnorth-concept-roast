@@ -366,7 +366,7 @@ figcaption{
   position:sticky;top:0;height:100svh;overflow:hidden;
   display:flex;flex-direction:column;justify-content:center;
   gap:clamp(2.2rem,5.5vw,3.6rem);
-  padding-block:calc(clamp(2.4rem,7vh,4.4rem) + 3.4rem) clamp(2.4rem,7vh,4.4rem);
+  padding-block:calc(clamp(2.4rem,7vh,4.4rem) + 3.4rem + 15px) clamp(2.4rem,7vh,4.4rem);
 }
 .pour-pin__head{display:grid;gap:.9rem;width:100%;align-content:start}
 .pour-pin__head .h2{margin-bottom:0}
@@ -539,6 +539,7 @@ figcaption{
 
 /* desktop: the cards hug their text, the figure sets the band's height */
 @media (min-width:900px){
+  .pour-pin__stage{padding-top:calc(clamp(2.4rem,7vh,4.4rem) + 3.4rem + 36px)}
   .pour-pin__track{height:clamp(200px,26svh,250px);align-items:flex-start}
   .pour-pin__track .step{height:auto;padding-bottom:0}
 }
