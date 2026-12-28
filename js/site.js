@@ -139,12 +139,65 @@
     });
   });
 
+  /* ---------- pinned horizontal chapter ---------- */
+  var pins = [];
+
+  function setupPins() {
+    pins = [];
+    if (reduce) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.pour-pin'), function (sec) {
+      var track = sec.querySelector('[data-track]');
+      var stage = sec.querySelector('.pour-pin__stage');
+      if (!track || !stage) return;
+      track.style.transform = 'translate3d(0,0,0)';
+      var travel = Math.max(0, track.scrollWidth - track.clientWidth);
+      sec.style.height = travel > 0 ? (stage.offsetHeight + travel) + 'px' : '';
+      var steps = Array.prototype.slice.call(track.querySelectorAll('[data-step]'));
+      pins.push({
+        sec: sec,
+        track: track,
+        travel: travel,
+        steps: steps,
+        centres: steps.map(function (el) { return el.offsetLeft + el.offsetWidth / 2; }),
+        top: 0,
+        active: -1
+      });
+    });
+  }
+
+  function drawPins() {
+    for (var i = 0; i < pins.length; i++) {
+      var pin = pins[i];
+      if (!pin.travel) continue;
+      if (pin.top > y + vh || pin.top + pin.travel + vh < y) continue;
+      var p = clamp((y - pin.top) / pin.travel, 0, 1);
+      pin.track.style.transform = 'translate3d(' + (-p * pin.travel).toFixed(2) + 'px,0,0)';
+      var mid = p * pin.travel + pin.track.clientWidth / 2;
+      var best = 0, bestD = Infinity;
+      for (var k = 0; k < pin.centres.length; k++) {
+        var d = Math.abs(pin.centres[k] - mid);
+        if (d < bestD) { bestD = d; best = k; }
+      }
+      if (best !== pin.active) {
+        pin.active = best;
+        for (var j = 0; j < pin.steps.length; j++) {
+          pin.steps[j].classList.toggle('is-on', j === best);
+        }
+      }
+    }
+  }
+
   function measure() {
     vh = window.innerHeight;
     for (var i = 0; i < tracks.length; i++) {
       var r = tracks[i].host.getBoundingClientRect();
       tracks[i].top = r.top + y;
       tracks[i].h = r.height;
+    }
+    setupPins();
+    for (var k = 0; k < pins.length; k++) {
+      var box = pins[k].sec.getBoundingClientRect();
+      pins[k].top = box.top + y;
     }
   }
 
@@ -160,6 +213,7 @@
       }
       t.fn(p);
     }
+    drawPins();
     if (bar) {
       var sh = root.scrollHeight - vh;
       bar.style.transform = 'scaleX(' + (sh > 0 ? clamp(y / sh, 0, 1) : 0).toFixed(4) + ')';
