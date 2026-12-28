@@ -536,3 +536,9 @@ figcaption{
   .js .quote__text .w{opacity:1 !important}
   .quote__rule{display:none}
 }
+
+/* desktop: the cards hug their text, the figure sets the band's height */
+@media (min-width:900px){
+  .pour-pin__track{height:min(34svh,300px);align-items:flex-start}
+  .pour-pin__track .step{height:auto;padding-bottom:0}
+}
