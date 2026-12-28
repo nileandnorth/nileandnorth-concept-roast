@@ -82,11 +82,13 @@
     tracks.push({ host: host, mode: mode, fn: fn, top: 0, h: 0 });
   }
 
-  /* vertical drift, image slower or faster than the text beside it */
+  /* figures shear against the type: y then x, as a share of their own size */
   Array.prototype.forEach.call(document.querySelectorAll('[data-drift]'), function (el) {
-    var amt = parseFloat(el.getAttribute('data-drift')) || 3;
+    var v = (el.getAttribute('data-drift') || '4,0').split(',');
+    var dy = parseFloat(v[0]) || 0;
+    var dx = parseFloat(v[1]) || 0;
     addTrack(el, 'centre', function (p) {
-      el.style.transform = 'translate3d(0,' + (p * amt).toFixed(2) + '%,0)';
+      el.style.transform = 'translate3d(' + (p * dx).toFixed(2) + '%,' + (p * dy).toFixed(2) + '%,0)';
     });
   });
 
@@ -99,14 +101,16 @@
     });
   });
 
-  /* lateral drift across the table plate */
-  var panEl = document.querySelector('[data-pan]');
-  if (panEl) {
-    var panAmt = parseFloat(panEl.getAttribute('data-pan')) || 2;
-    addTrack(panEl.closest('section'), 'centre', function (p) {
-      panEl.style.transform = 'translate3d(' + (p * panAmt).toFixed(2) + '%,0,0) scale(1.06)';
+  /* the full-bleed plates travel sideways under their type */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-pan]'), function (el) {
+    var v = (el.getAttribute('data-pan') || '6,0').split(',');
+    var px = parseFloat(v[0]) || 0;
+    var py = parseFloat(v[1]) || 0;
+    var need = 1 + (2 * Math.max(Math.abs(px), Math.abs(py)) + 3) / 100;
+    addTrack(el.closest('section'), 'centre', function (p) {
+      el.style.transform = 'translate3d(' + (p * px).toFixed(2) + '%,' + (p * py).toFixed(2) + '%,0) scale(' + need.toFixed(3) + ')';
     });
-  }
+  });
 
   /* the house statement reads itself while pinned */
   var quote = document.querySelector('.quote');
